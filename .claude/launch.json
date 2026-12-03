@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "trato",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["servidor.py", "8822"],
+      "port": 8822
+    }
+  ]
+}

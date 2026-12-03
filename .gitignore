@@ -1,0 +1,10 @@
+# Llave del proveedor de datos: nunca se sube
+config.local.json
+.env
+# Datos de dueños descargados (cada quien baja los suyos)
+_cache/
+# Video y transcripción del entrenamiento (material ajeno y pesado)
+_investigacion/
+__pycache__/
+*.pyc
+.claude/settings.local.json
